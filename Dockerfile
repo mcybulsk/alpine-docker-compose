@@ -1,7 +1,7 @@
 FROM alpine:3.25
 
 # renovate: datasource=github-tags depName=docker/cli
-ENV DOCKER_VERSION="v29.10.1"
+ENV DOCKER_VERSION="v29.10.2"
 # renovate: datasource=github-tags depName=docker/compose
 ENV DOCKER_COMPOSE_VERSION="v5.8.1"
 
